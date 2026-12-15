@@ -2,7 +2,7 @@
 
 ## Morning Planning
 
-![Cloudy morning](https://octodex.github.com/images/original.png)
+< img alt="Cloudy morning" src="https://octodex.github.com/images/original.png" width="100" align="right">
 
 - [ ] Check out the [GitHub blog](https://github.blog/) for topic ideas.
 - [ ] Learn about [GitHub Pages](https://skills.github.com/#first-day-on-github).
